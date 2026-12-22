@@ -1,35 +1,23 @@
-<div align="center">
-
 # Chaladshop AI Tools
 
-**Local-First MIT CLI Tools, Agent Skills & stdio MCP Servers for AI Builders**
+**10 local-first, zero-dependency MIT CLI tools, Agent Skills (`SKILL.md`), and stdio MCP servers** built for Claude Code, Cursor, Gemini CLI, OpenClaw, and Hermes Agent.
 
-[![Storefront](https://img.shields.io/badge/Storefront-chaladshop.store-38bdf8?style=for-the-badge)](https://www.chaladshop.store)
-[![DEV.to](https://img.shields.io/badge/DEV.to-%40chaladshop-0A0A0A?style=for-the-badge&logo=devdotto)](https://dev.to/chaladshop)
-[![ClawHub](https://img.shields.io/badge/ClawHub-9%20Skills-34d399?style=for-the-badge)](https://clawhub.ai/chaladshop)
-[![Glama MCP](https://img.shields.io/badge/Glama-MCP%20Live-6366f1?style=for-the-badge)](https://glama.ai/mcp/servers/chaladshop/reelpack)
+👉 **Storefront & Live CLI Specimen:** [www.chaladshop.store](https://www.chaladshop.store) · **Bluesky:** [@clairekim23.bsky.social](https://bsky.app/profile/clairekim23.bsky.social) · **All 10 Pro Packs Bundle ($39 — use `LAUNCH20` for 20% off):** [Unlock Suite](https://buy.stripe.com/4gM7sK0QJ4XKbiG2q4cjS02)
 
-</div>
-
----
-
-### 9 Flagship MIT Open-Core Tools (`$0` Forever Local CLI + `SKILL.md` + stdio MCP)
-
-| Tool | What It Does | Quick Install |
-| :--- | :--- | :--- |
-| **[`reelpack`](https://github.com/chaladshop/reelpack)** | Short-video FFmpeg packager: 0.5s cover frames, `-16 LUFS` loudness, 16-frame QA strips + MCP | `npx skills add chaladshop/reelpack --skill reelpack` |
-| **[`llm-budget-guard`](https://github.com/chaladshop/llm-budget-guard)** | Fail-closed LLM spend caps, free-tier endpoint probe & budget auditing MCP | `npx skills add chaladshop/llm-budget-guard --skill llm-budget-guard` |
-| **[`hookbench`](https://github.com/chaladshop/hookbench)** | Viral 0–3s hook density scorer, cut-pacing benchmarker & 8-method remix planner | `npx skills add chaladshop/hookbench --skill hookbench` |
-| **[`mcp-doctor`](https://github.com/chaladshop/mcp-doctor)** | Zero-dependency stdio MCP latency benchmarker, schema validator & Glama/secret repo auditor | `npx skills add chaladshop/mcp-doctor --skill mcp-doctor` |
-| **[`prompt-diff`](https://github.com/chaladshop/prompt-diff)** | Deterministic prompt regression tester, monthly USD token-cost diff & CI quality gate | `npx skills add chaladshop/prompt-diff --skill prompt-diff` |
-| **[`llms-txt-gen`](https://github.com/chaladshop/llms-txt-gen)** | One-command `llms.txt` generator, validator & live 0–100 AEO readiness auditor | `npx skills add chaladshop/llms-txt-gen --skill llms-txt-gen` |
-| **[`skill-lint`](https://github.com/chaladshop/skill-lint)** | Agent Skill (`SKILL.md`) & multi-agent plugin manifest validator + prompt-injection linter | `npx skills add chaladshop/skill-lint --skill skill-lint` |
-| **[`context-diet`](https://github.com/chaladshop/context-diet)** | Repo token-budget analyzer & `.claudeignore`/`.cursorignore` optimizer (cut waste up to 60%) | `npx skills add chaladshop/context-diet --skill context-diet` |
-| **[`webhook-replay`](https://github.com/chaladshop/webhook-replay)** | Local-first Stripe, GitHub & HMAC webhook signer, verifier & deterministic replay CLI + MCP | `npx skills add chaladshop/webhook-replay --skill webhook-replay` |
+| # | Repository | What it solves | One-line Skill Install |
+|---|---|---|---|
+| 1 | [**agent-vault-kit**](https://github.com/chaladshop/agent-vault-kit) *(NEW)* | Offline RFC 6238 2FA TOTP, PBKDF2-SHA256, human persona gen & multi-format cookie parser + MCP | `npx skills add chaladshop/agent-vault-kit --skill agent-vault-kit` |
+| 2 | [**context-diet**](https://github.com/chaladshop/context-diet) | Cut Claude Code & Cursor token waste up to 60% with `.claudeignore` / `.cursorignore` | `npx skills add chaladshop/context-diet --skill context-diet` |
+| 3 | [**llm-budget-guard**](https://github.com/chaladshop/llm-budget-guard) | Fail-closed LLM spend caps & free/local endpoint probes | `npx skills add chaladshop/llm-budget-guard --skill llm-budget-guard` |
+| 4 | [**mcp-doctor**](https://github.com/chaladshop/mcp-doctor) | Benchmark local stdio MCP latency & audit repo readiness (0–100) | `npx skills add chaladshop/mcp-doctor --skill mcp-doctor` |
+| 5 | [**prompt-diff**](https://github.com/chaladshop/prompt-diff) | Diff prompt regressions & forecast monthly USD token spend in CI | `npx skills add chaladshop/prompt-diff --skill prompt-diff` |
+| 6 | [**reelpack**](https://github.com/chaladshop/reelpack) | Deterministic FFmpeg short-video packager (`-16 LUFS`, 0.5s cover, 16-frame QA) | `npx skills add chaladshop/reelpack --skill reelpack` |
+| 7 | [**hookbench**](https://github.com/chaladshop/hookbench) | Score 0–3s hook density & cut pacing locally via FFmpeg | `npx skills add chaladshop/hookbench --skill hookbench` |
+| 8 | [**llms-txt-gen**](https://github.com/chaladshop/llms-txt-gen) | Generate spec-compliant `llms.txt` & score live URLs 0–100 for AEO | `npx skills add chaladshop/llms-txt-gen --skill llms-txt-gen` |
+| 9 | [**skill-lint**](https://github.com/chaladshop/skill-lint) | Validate `SKILL.md` frontmatter, injection safety & 5 agent plugin manifests | `npx skills add chaladshop/skill-lint --skill skill-lint` |
+| 10 | [**webhook-replay**](https://github.com/chaladshop/webhook-replay) | Sign, verify & replay Stripe/GitHub HMAC-SHA256 webhooks locally | `npx skills add chaladshop/webhook-replay --skill webhook-replay` |
 
 ---
 
-### Optional Pro Packs & All-Access 9-Tool Bundle
-- 🚀 **Launch Special:** Apply code **`LAUNCH20`** at Stripe Checkout for **20% OFF**!
-- **All-Access 9-Tool Bundle ($39 one-time — Save $132):** [Unlock All 9 Pro Packs](https://buy.stripe.com/4gM7sK0QJ4XKbiG2q4cjS02)
-- **Full Hub & Docs:** [https://www.chaladshop.store](https://www.chaladshop.store) · Support: `support@chaladshop.store`
+- **Free 10-Tool AI Agent Cheat Sheet + `LAUNCH20` (20% Off):** https://www.chaladshop.store/#free-kit
+- **Support:** support@chaladshop.store
