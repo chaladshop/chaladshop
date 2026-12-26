@@ -4,6 +4,15 @@
 [![MIT Open Source](https://img.shields.io/badge/Tools-11_MIT_Repos-16a34a)](https://github.com/chaladshop?tab=repositories)
 [![Storefront](https://img.shields.io/badge/Storefront-chaladshop.store-2563eb)](https://www.chaladshop.store)
 
+
+## 30-Second Live Suite Demo
+
+[![Chaladshop AI Tools 30s Demo](https://www.chaladshop.store/demos/media/demo-storefront-hero.gif)](https://www.chaladshop.store/demos/media/demo-storefront-hero.mp4)
+
+- **20 Official Anthropic MCP Registry Servers:** https://www.chaladshop.store
+- **Watch HD Demo (1280x720):** https://www.chaladshop.store/demos/media/demo-storefront-hero.mp4
+- **24/7 US AI Sales & Technical Concierge (Opt-In SMS/Call):** `+1 (915) 335-7114` (Text `DEMO` or `LAUNCH20`)
+
 **11 local-first, zero-dependency MIT CLI tools, Agent Skills (`SKILL.md`), and MCP servers** built for Claude Code, Cursor, Gemini CLI, OpenClaw, and Hermes Agent. Zero SaaS bloat.
 
 <!-- LIVE-MCP-START -->
